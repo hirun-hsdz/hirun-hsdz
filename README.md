@@ -83,6 +83,12 @@ public class HirunHansaka {
 </div>
 
 
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com?user=hirun-hsdz&theme=tokyonight&hide_border=true&background=0A0F1F&ring=00E5FF&fire=A855F7&currStreakLabel=00E5FF&sideLabels=00E5FF&dates=8B949E" width="100%" />
+
+</div>
+
 <!-- ===================== CURRENT FOCUS ===================== -->
 
 <h2 align="center">Currently Working On</h2>
