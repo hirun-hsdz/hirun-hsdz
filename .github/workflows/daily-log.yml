@@ -9,6 +9,9 @@ on:
         required: true
         type: string
 
+  schedule:
+    - cron: '30 12 * * *'
+
 permissions:
   contents: write
 
